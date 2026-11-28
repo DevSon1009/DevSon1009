@@ -14,7 +14,8 @@
 
 ## 🌐 Socials
 ẢNH CÁC THÀNH TÍCH:https://drive.google.com/drive/folders/1PErErkgGIr61ELzrx-Oa357Y0uAIHLNH?usp=sharing
-GIấy chứng nhận:
+
+GIấy chứng nhận:https://drive.google.com/drive/folders/1JSTyoAedSFvXfAp8P7KQplSSql4wmfG-?usp=sharing
 
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/sonzz.nss)
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/nguyenson3144)
