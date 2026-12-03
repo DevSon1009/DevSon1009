@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+    <img src="https://img.shields.io/badge/Focus-Website%20%7C%20AI%20%7C%20Cybersecurity-0B3D91?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Status-Building%20Projects-2EA44F?style=for-the-badge" />
 </p>
 
